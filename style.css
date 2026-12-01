@@ -3,7 +3,8 @@ h1 {
     text-align: center;
     font-size: xx-large;
   text-shadow: 1px 1px 2px black, 0 0 25px green, 0 0 5px red;
-    color:#deb43c
+    color:#deb43c;
+
 }
 
 h2{
@@ -15,6 +16,7 @@ body{
     font-family: "new roman time" serif;
     color: white;
     background-color: #517044;
+    
 }
 
 nav{
@@ -35,4 +37,29 @@ p {
 
 .image {
     display: flex;
+}
+img {
+  opacity: 0.6;
+}
+/* unvisited link */
+a:link {
+  color: #deb43c;
+    text-decoration: none
+}
+
+/* visited link */
+a:visited {
+  color: blue;
+}
+/* The animation code */
+@keyframes myAnimation {
+  from {background-color: red;}
+  to {background-color: yellow;}
+}
+
+/* The element to apply the animation to */
+.Titleglow {
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 15s;
 }
