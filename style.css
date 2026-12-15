@@ -1,5 +1,4 @@
 h1 {
-  color: white;
   text-align: center;
   font-size: xx-large;
   text-shadow:
@@ -18,7 +17,7 @@ h2 {
     0 0 5px red;
 }
 body {
-  font-family: "new roman time" serif;
+  font-family: "times new roman" serif;
   color: white;
   background-color: #0f3d1e;
 }
@@ -26,8 +25,8 @@ body {
 nav a {
   display: inline-block;
   color: #ffffff;
-  text-decoration: none;
-  background-color: #1b261d;
+  text-decoration:none;
+  background-color: #0f3d1e;
   padding: 8px 12px;
   margin: 5px;
   border: 1px solid #d4af37;
@@ -83,17 +82,6 @@ img {
   opacity: 0.6;
 }
 
-.video {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-iFrame {
-  max-height: 1080px;
-  max-width: 1920px;
-}
-
 /* unvisited link */
 a:link {
   color: #deb43c;
@@ -102,5 +90,5 @@ a:link {
 
 /* visited link */
 a:visited {
-  color: blue;
+  color: #f2f2ff;
 }
